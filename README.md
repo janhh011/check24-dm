@@ -47,10 +47,10 @@ Die Nutzer:innen müssen dafür nichts Neues lernen. Teilen per DM kennt jede:r,
 
 <table>
   <tr>
-    <td width="300" valign="top">
-      <img src="docs/demo.gif" alt="Demo: Reel teilen, KI erkennt Shanghai, Bucket List, Push" width="280">
-    </td>
-    <td valign="top">
+<td width="300" valign="top">
+<img src="docs/demo.gif" alt="Demo: Reel teilen, KI erkennt Shanghai, Bucket List, Push" width="280">
+</td>
+<td valign="top">
 
 **Ein Durchlauf in 27 Sekunden**
 
@@ -65,8 +65,8 @@ Alles, was im GIF passiert, ist echt geklickt, und die Erkennung kommt live von 
 
 👉 **Selbst ausprobieren:** [reel-to-trip.vercel.app](https://reel-to-trip.vercel.app)
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <p align="center">
